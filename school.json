@@ -1,4 +1,12 @@
 {
-  "firebase": null,
-  "clientId": ""
+  "firebase": {
+    "apiKey": "AIzaSyDC55bY4Sejw5BQzo0L0Kas1w0_f7G8vH0",
+    "authDomain": "cpes-morning-reading.firebaseapp.com",
+    "databaseURL": "https://cpes-morning-reading-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "projectId": "cpes-morning-reading",
+    "storageBucket": "cpes-morning-reading.firebasestorage.app",
+    "messagingSenderId": "354753332255",
+    "appId": "1:354753332255:web:b549aa876c1dbca244c12a"
+  },
+  "googleLogin": true
 }
